@@ -6,8 +6,24 @@
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
-	"author": "",
-	"license": "ISC",
+	"authors": [
+		{
+			"name": "Nolan Kovacik",
+			"email": "noltron000@gmail.com",
+			"url": "https://nebuloid.dev/"
+		},
+		{
+			"name": "Connor Cahill",
+			"email": "connorcahill913@gmail.com",
+			"url": "https://connorcahill.com/"
+		},
+		{
+			"name": "Keoni Murray",
+			"email": "keonimurray45@gmail.com",
+			"url": "https://github.com/Keyology"
+		}
+	],
+	"license": "MIT",
 	"dependencies": {
 		"body-parser": "^2.4.0",
 		"express": "^5.3.0"
