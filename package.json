@@ -1,15 +1,46 @@
 {
-  "name": "routes-mini-project",
-  "version": "1.0.0",
-  "description": "",
-  "main": "app.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "body-parser": "^1.18.3",
-    "express": "^4.16.4"
-  }
+	"name": "routes-mini-project",
+	"private": false,
+	"license": "MIT",
+	"version": "2.0.0",
+	"description": "",
+	"keywords": [],
+	"homepage": "https://projects.nebuloid.dev/routes-mini-project/",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/noltron000/routes-mini-project.git"
+	},
+	"bugs": {
+		"email": "noltron000@gmail.com",
+		"url": "https://github.com/noltron000/routes-mini-project/issues"
+	},
+	"authors": [
+		{
+			"name": "Nolan Kovacik",
+			"email": "noltron000@gmail.com",
+			"url": "https://nebuloid.dev/"
+		},
+		{
+			"name": "Connor Cahill",
+			"email": "connorcahill913@gmail.com",
+			"url": "https://connorcahill.com/"
+		},
+		{
+			"name": "Keoni Murray",
+			"email": "keonimurray45@gmail.com",
+			"url": "https://github.com/Keyology"
+		}
+	],
+	"type": "module",
+	"main": "source/app.mjs",
+	"files": [],
+	"scripts": {
+		"start": "node source/app.mjs",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"dependencies": {
+		"body-parser": "^2.4.0",
+		"express": "^5.3.0",
+		"node": "^26.0.0"
+	}
 }
