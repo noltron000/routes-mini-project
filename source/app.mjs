@@ -1,6 +1,7 @@
-const express = require('express');
+import bodyParser from 'body-parser'
+import express from 'express'
+
 const app = express();
-const bodyParser = require('body-parser')
 
 app.use(bodyParser.urlencoded({
 	extended: false

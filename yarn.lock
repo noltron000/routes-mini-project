@@ -298,6 +298,18 @@ negotiator@^1.0.0:
   dependencies:
     content-type "^2.1.0"
 
+node-bin-setup@^1.0.0:
+  version "1.1.4"
+  resolved "https://registry.yarnpkg.com/node-bin-setup/-/node-bin-setup-1.1.4.tgz#e5a666044152b54d8d84b95297977ae07fd04047"
+  integrity sha512-vWNHOne0ZUavArqPP5LJta50+S8R261Fr5SvGul37HbEDcowvLjwdvd0ZeSr0r2lTSrPxl6okq9QUw8BFGiAxA==
+
+node@^26.0.0:
+  version "26.13.1"
+  resolved "https://registry.yarnpkg.com/node/-/node-26.13.1.tgz#c52d79cee36c6d00ab503e27f3538952130ba80e"
+  integrity sha512-PPirIyoMVCkAK3m443GBwn9RVk51yTbjTs9xnqDW4Ox1B+laMLK2uSzp4qpOoVCYrRcxSbRDF159V0AHMU1c/g==
+  dependencies:
+    node-bin-setup "^1.0.0"
+
 object-inspect@^1.13.3, object-inspect@^1.13.4:
   version "1.14.0"
   resolved "https://registry.yarnpkg.com/object-inspect/-/object-inspect-1.14.0.tgz#8d373f7293f9d0ba656de41bdb7a55992255af46"
