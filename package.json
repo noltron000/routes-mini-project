@@ -1,10 +1,18 @@
 {
 	"name": "routes-mini-project",
-	"version": "1.0.0",
+	"private": false,
+	"license": "MIT",
+	"version": "2.0.0",
 	"description": "",
-	"main": "app.js",
-	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+	"keywords": [],
+	"homepage": "https://projects.nebuloid.dev/routes-mini-project/",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/noltron000/routes-mini-project.git"
+	},
+	"bugs": {
+		"email": "noltron000@gmail.com",
+		"url": "https://github.com/noltron000/routes-mini-project/issues"
 	},
 	"authors": [
 		{
@@ -23,7 +31,12 @@
 			"url": "https://github.com/Keyology"
 		}
 	],
-	"license": "MIT",
+	"type": "module",
+	"main": "source/app.mjs",
+	"files": [],
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
 	"dependencies": {
 		"body-parser": "^2.4.0",
 		"express": "^5.3.0"
