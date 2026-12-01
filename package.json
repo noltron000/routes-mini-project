@@ -1,10 +1,10 @@
 {
 	"name": "routes-mini-project",
-	"private": false,
-	"license": "MIT",
 	"version": "2.0.0",
 	"description": "",
 	"keywords": [],
+	"private": false,
+	"license": "MIT",
 	"homepage": "https://projects.nebuloid.dev/routes-mini-project/",
 	"repository": {
 		"type": "git",
