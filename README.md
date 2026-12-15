@@ -2,6 +2,7 @@
 
 # Routes Mini-Project
 This mini-project was used during class to help conceptualize certain concepts about backend routers using express.
+The idea is to browse different venues, and see a list of possible events for each venue.
 
 ![empty stadium banner artwork](https://repository-images.githubusercontent.com/155286299/520e49ed-0992-4198-9d8d-000ddfbb1550)
 
