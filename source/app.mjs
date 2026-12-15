@@ -41,5 +41,5 @@ app.post('/venues/events', (req, res) => {
 })
 
 app.listen(3000, () => {
-	console.log('working');
+	console.log('http://localhost:3000/venues');
 })
