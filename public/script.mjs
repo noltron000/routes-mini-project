@@ -46,10 +46,12 @@ try {
 		? 'No venues available.'
 		: ''
 
-} catch (error) {
+}
+catch (error) {
 	const message =
 		error instanceof Error
 		? error.message
 		: String(error)
+
 	status.textContent = `Unable to load venues: ${message}`
 }
