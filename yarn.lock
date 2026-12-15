@@ -10,7 +10,7 @@ accepts@^2.0.0:
     mime-types "^3.0.0"
     negotiator "^1.0.0"
 
-body-parser@^2.3.0, body-parser@^2.4.0:
+body-parser@^2.3.0:
   version "2.4.0"
   resolved "https://registry.npmjs.org/body-parser/-/body-parser-2.4.0.tgz"
   integrity sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==
