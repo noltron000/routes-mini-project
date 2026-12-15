@@ -3,5 +3,5 @@ import {venues} from './venue-controller.mjs'
 
 router.post('/venues/events', (req, res) => {
 	venues.push(req.body.events)
-	console.log(venues)
+	res.sendStatus(204)
 })

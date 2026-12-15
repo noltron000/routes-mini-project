@@ -20,3 +20,5 @@ router.get('/venues', (req, res) => {
 router.get('/venues/:id', (req, res) => {
 	res.send(venues[req.params.id])
 })
+
+export {venues}
