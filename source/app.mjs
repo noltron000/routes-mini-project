@@ -1,11 +1,13 @@
 import bodyParser from 'body-parser'
 import express from 'express'
 
-const app = express();
+const app = express()
 
-app.use(bodyParser.urlencoded({
-	extended: false
-}))
+app.use(
+	bodyParser.urlencoded({
+		extended: false,
+	}),
+)
 
 app.use(bodyParser.json())
 
@@ -13,16 +15,16 @@ app.use(bodyParser.json())
 // our models
 const venues = [
 	{
-		id: "0",
+		id: '0',
 		name: 'AT&T Park',
-		events: []
+		events: [],
 	},
 	{
-		id: "1",
+		id: '1',
 		name: 'Dolores Park',
-		events: []
-	}
-];
+		events: [],
+	},
+]
 
 app.get('/venues', (req, res) => {
 	// returns events in json
@@ -36,10 +38,10 @@ app.get('/venues/:id', (req, res) => {
 
 app.post('/venues/events', (req, res) => {
 	// allow user to submit events
-	venues.push(req.body.events);
-	console.log(venues);
+	venues.push(req.body.events)
+	console.log(venues)
 })
 
 app.listen(3000, () => {
-	console.log('http://localhost:3000/venues');
+	console.log('http://localhost:3000/venues')
 })
