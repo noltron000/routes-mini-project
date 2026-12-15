@@ -1,5 +1,10 @@
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 
+# Routes Mini-Project
+This mini-project was used during class to help conceptualize certain concepts about backend routers using express.
+
+![empty stadium banner artwork](https://repository-images.githubusercontent.com/155286299/520e49ed-0992-4198-9d8d-000ddfbb1550)
+
 ## Instructions
 1. Install Node.js 26 LTS and Yarn Classic (1.x).
 1. Run `yarn install` in the project root.
